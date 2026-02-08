@@ -1,7 +1,7 @@
 # ⭐ 5-Star Potato–Leek Soup with Mushroom Butter & Bacon
 ### With Homemade Stock, Bread & Wine Pairing
 
-**Serves:** 5–6  
+**Serves:** 6-8  
 **Active Time:** ~1 hour  
 **Plus Stock Time:** 8–12 hours
 
@@ -36,21 +36,21 @@ Very sweet wines or heavy Cabernets.
 
 ## Ingredients (Makes ~5 cups)
 - 2 lb chicken backs/wings/carcass
-- 1 carrot, chopped
-- 1 celery stalk, chopped
-- ½ onion, quartered
+- 6 carrot, chopped
+- 2 cups bok choy, chopped
+- 1 onion, roughly chopped
 - 2 garlic cloves, smashed
 - 1 bay leaf
 - Few thyme sprigs
-- ½ tsp MSG (optional)
-- 6–8 cups cold water
+- 1 tsp MSG
+- Cover with cold water (6-8 cups)
 
 ## Method
-1. Put everything in slow cooker.
+1. Put everything in a pot.
 2. Add water to cover.
 3. Cover with lid.
-4. Cook on LOW 8–12 hours.
-5. Strain. Do not press.
+4. Cook on LOW 8–12 hours (just under a simmer).
+5. Strain.
 6. Chill and skim fat (optional).
 
 Reserve 4 cups for soup.
@@ -71,7 +71,7 @@ Reserve 4 cups for soup.
 1. Put mushrooms in bowl.
 2. Pour over 3 cups boiling water.
 3. Soak 25–30 min.
-4. Remove mushrooms.
+4. Remove mushrooms when fully hydrated.
 5. Strain liquid through paper towel.
 6. Save liquid.
 
@@ -79,7 +79,7 @@ Reserve 4 cups for soup.
 1. Finely chop mushrooms.
 2. Heat skillet, medium.
 3. Add butter, mushrooms, salt.
-4. Cook 10–12 min until dry and glossy.
+4. Cook 10–12 min until they start to sweat.
 5. Add soy/Worcestershire (optional).
 6. Remove from heat.
 
@@ -93,11 +93,10 @@ Makes ~½ cup. Refrigerate or freeze extra.
 - 5 slices thick-cut bacon, diced
 
 ## Method
-1. Add bacon to cold pan.
-2. Heat to medium.
-3. Cook 7–9 min until crisp.
+1. Add bacon to foiled cookie sheet.
+2. Set to 400F.
+3. Cook 18-20 min until crisp.
 4. Drain on paper towel.
-5. Save 1 tsp fat (optional).
 
 ---
 
@@ -112,15 +111,14 @@ Makes ~½ cup. Refrigerate or freeze extra.
 - 1 medium shallot, minced
 - 3 cloves garlic, minced
 - 4 cups chicken stock
-- ¾ cup heavy cream
+- 1-1.5 cup heavy cream
 
 ### Flavor
-- 1½ Tb dry white wine
+- ½ cup dry white wine
 - ¾ tsp MSG
 - ⅓ tsp smoked paprika
 - 2 pinches cayenne
 - 1½ tsp thyme
-- Parmesan rind (optional)
 
 ### Finish
 - 1½ tsp cold butter
@@ -173,20 +171,17 @@ Add:
 - Potatoes
 - Stock (4 cups)
 - ½ cup mushroom liquid
-- Parmesan rind
 - MSG
 
 Liquid should just cover.
 
 Simmer 18–20 min until tender.
-Remove rind.
 
 ---
 
 ## 4. Blend for Texture
-Scoop out ~⅓ of potatoes.
-Blend rest until smooth.
-Return chunks.
+Scoop out ~⅓ of soup.
+Blend until smooth.
 
 ---
 
@@ -197,6 +192,7 @@ Stir in:
 - Cayenne
 - Pepper
 - 2–3 Tb mushroom butter
+- bacon bits
 
 Taste.
 Adjust salt.
@@ -211,27 +207,10 @@ Stir in cold butter.
 
 ## 7. Serve
 Top with:
-- Bacon
+- Bacon bits
 - Chives
 - Chili oil
 - Fresh pepper
 - Optional cream swirl
 
 Serve hot with bread and wine.
-
----
-
-# FINAL RESULT
-
-You will get:
-
-- Silky base
-- Tender chunks
-- Deep umami
-- Gentle heat
-- Crispy contrast
-- Glossy finish
-
-Comfort + elegance + character.
-
-Restaurant-level soup.
